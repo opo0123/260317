@@ -1,0 +1,41 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+ul,
+li {
+  list-style: none;
+}
+a {
+  color: #333;
+  text-decoration: none;
+}
+/* 공통영역 */
+.inner {
+  margin: 0 auto;
+  width: 1200px;
+  background-color: azure;
+}
+/* 전체영역 */
+.wrap {
+  background-color: aliceblue;
+}
+/* 상단 */
+header {
+  padding: 20px 0;
+  background-color: antiquewhite;
+}
+/* 비주얼 */
+.visual {
+  padding: 50px 0;
+  background-color: cornflowerblue;
+}
+/* 상품목록 */
+section {
+  background-color: beige;
+}
+/* 하단 */
+footer {
+  background-color: blueviolet;
+}
